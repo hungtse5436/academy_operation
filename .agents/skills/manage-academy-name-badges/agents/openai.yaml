@@ -1,0 +1,4 @@
+interface:
+  display_name: "學院名牌資料維護"
+  short_description: "查詢、新增與更新 Notion 名牌唯一資料來源"
+  default_prompt: "使用 $manage-academy-name-badges 從 Notion 名牌資料庫取得活動名牌，並安全處理新人物或公司職稱異動。"
