@@ -1,0 +1,4 @@
+interface:
+  display_name: "學院新成員建檔"
+  short_description: "核對新成員帳號與履歷，並同步建檔至屆別表及學院成員總表"
+  default_prompt: "Use $onboard-academy-members to validate and onboard new academy members into both Notion databases."
