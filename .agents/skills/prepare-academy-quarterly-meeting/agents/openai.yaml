@@ -1,4 +1,4 @@
 interface:
   display_name: "學院季會籌備"
-  short_description: "整理季會報名資料、核對學院成員身分並安全更新 Google 試算表"
-  default_prompt: "使用 $prepare-academy-quarterly-meeting 讀取最新季會報名表，核對學院成員身分並先提供差異預覽。"
+  short_description: "整理季會報名資料、核對學院身分並安全建立簽到表"
+  default_prompt: "使用 $prepare-academy-quarterly-meeting 讀取最新季會報名表，核對學院成員身分並建立簽到表；任何寫入前先提供差異預覽。"
