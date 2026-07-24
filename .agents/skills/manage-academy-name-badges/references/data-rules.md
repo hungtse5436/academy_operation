@@ -65,11 +65,10 @@
 
 ## Google 試算表
 
-參考來源（依然以 Notion 為唯一資料來源）：
-
-- Spreadsheet ID：`1nBuiapJ1usHoYHkvqUlIrCO7DM4BQiLdRFJo3KmmteQ`
-- 工作表：`簽到表`
-- Sheet ID／gid：`152673836`
-- 舊名牌區：`I:K`、`M:O`、`Q:S`，依序為姓名、公司、職稱。
-
-只有在使用者要求核對簽到表、處理新活動或匯入新報名時才讀取。不得把舊表內容無條件視為最新資料。
+- 每次使用此 skill，都必須由使用者提供本次要檢查的 Google Sheet 完整連結。
+- 不保存或預設固定 Spreadsheet ID，也不得沿用先前對話的連結、舊匯出檔或歷史快照。
+- 從連結解析 Spreadsheet ID 與目標工作表 `gid`。若無法唯一辨識工作表，必須先請使用者提供正確工作表連結。
+- 用 `gws` CLI 即時讀取連結所指工作表的 `I:K`；三欄依序為名牌姓名、公司、職稱。
+- 每筆候選資料都要保留來源 Spreadsheet ID、工作表名稱或 `gid`、列號、原始 `I:K` 值與讀取時間，以供差異摘要與回查。
+- 來源欄位與 provenance 僅用於本次處理與摘要，不寫入 Notion 名牌資料，除非 Notion schema 與使用者指示另有明確要求。
+- Google 試算表仍是核對來源，Notion 仍是名牌內容的 SSOT；不得把 `I:K` 的內容無條件視為最新資料或直接覆蓋 Notion。
